@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HourGrid for iPhone and iPad – Support</title>
+<title>Hourwagon for iPhone and iPad – Support</title>
 <style>
   :root { color-scheme: light dark; --fg: #13211e; --muted: #47605a; --bg: #f1f9f7; --accent: #006b5a; }
   @media (prefers-color-scheme: dark) { :root { --fg: #e2f0ec; --muted: #b0c7c1; --bg: #0a1614; --accent: #62d6bf; } }
@@ -20,10 +20,10 @@
 </head>
 <body>
 <main>
-<h1>HourGrid support</h1>
-<p class="muted">HourGrid: Time Zone Planner, for iPhone and iPad · Developer: Hasan Bayramoglu</p>
+<h1>Hourwagon support</h1>
+<p class="muted">Hourwagon: Time Zone Planner, for iPhone and iPad · Developer: Hasan Bayramoglu</p>
 
-<p>HourGrid keeps your planners on your device. It has no account and no server.</p>
+<p>Hourwagon keeps your planners on your device. It has no account and no server.</p>
 
 <h2>Contact</h2>
 <p>Email <a href="mailto:hasan.bayramoglu.developer@gmail.com">hasan.bayramoglu.developer@gmail.com</a>. Please say which device and iOS version you use.</p>
@@ -31,50 +31,75 @@
 <h2>How the times are worked out</h2>
 <table>
   <tr><th>What you see</th><th>What it means</th></tr>
-  <tr><td>A checked half hour</td><td>It is a workday for this person, and the whole half hour is within their working hours, in their own time zone</td></tr>
+  <tr><td>A train</td><td>One person's working hours, with a wagon for every hour and their own time on its roof</td></tr>
+  <tr><td>Light and dark grass</td><td>6 AM to 6 PM on that person's clock, and the rest of their day. Not sunrise</td></tr>
+  <tr><td>The bridge</td><td>The meeting. Someone stands on it when the whole meeting is within their working hours. A dashed outline means that it isn't</td></tr>
+  <tr><td>White bars beside the hours</td><td>The times when the most people work</td></tr>
   <tr><td>All available</td><td>Everyone in the planner is working</td></tr>
   <tr><td>2 of 3 available</td><td>The most people who work at the same time on this day</td></tr>
   <tr><td>Part of this time</td><td>The number stays the same during the whole time, but this person comes or goes</td></tr>
 </table>
 <ul>
-  <li><strong>The day the clocks change.</strong> The grid shows the real day, so it has 23 or 25 hours, and a note names the cities where the clocks change.</li>
-  <li><strong>A time looks wrong.</strong> HourGrid uses the time-zone rules built into iOS. When a country changes its rules, an iOS update brings the new ones.</li>
-  <li><strong>Nepal and other places 15 or 45 minutes off.</strong> The grid has half hours in its own time zone. One counts only when all of it is within someone's working hours.</li>
+  <li><strong>The day the clocks change.</strong> The yard shows the real day, so it has 23 or 25 hours. Times names the cities where the clocks change.</li>
+  <li><strong>A time looks wrong.</strong> Hourwagon uses the time-zone rules built into iOS. When a country changes its rules, an iOS update brings the new ones.</li>
+  <li><strong>Nepal and other places 15 or 45 minutes off.</strong> Their trains stand between the ties. A half hour counts only when all of it is within someone's working hours.</li>
 </ul>
 
 <h2>Planning</h2>
 <ul>
-  <li><strong>Another date.</strong> Use the arrows or tap the date. Today goes back to the current day.</li>
-  <li><strong>Another time zone for the grid.</strong> Tap the city under the date. The best times are shown in that time zone and in everyone's own.</li>
+  <li><strong>Move the meeting.</strong> Drag anywhere on the yard, or tap the large time to choose start and length. It then keeps this time of day on every date. Next Best goes to the best times.</li>
+  <li><strong>Change someone's hours.</strong> Tap their train and pull one of its ends. All Details has the name, city and workdays.</li>
+  <li><strong>Another date.</strong> Use the arrows or tap the date. When a date has passed, the planner moves on to the same weekday.</li>
+  <li><strong>Another time zone.</strong> Tap the city beside the date.</li>
   <li><strong>My city isn't in the list.</strong> Choose a city with the same time, then type your own city in City Label.</li>
   <li><strong>Someone works at night.</strong> Working hours end on the day they start, at midnight at the latest.</li>
-  <li><strong>I can't add more.</strong> The free version has 1 planner with up to 3 people. With HourGrid Pro there is no limit on planners, and each can have up to 6 people.</li>
+  <li><strong>I can't add more.</strong> The free version has 1 planner with up to 3 people. With Hourwagon Pro there is no limit on planners, and each can have up to 6 people.</li>
 </ul>
 
 <h2>Sharing</h2>
 <ul>
-  <li>Open a planner and tap the share button. You can copy the best times as text or send them with another app. This needs HourGrid Pro.</li>
-  <li>HourGrid doesn't read or change your calendar and sends no invitations.</li>
+  <li>Tap Send This Time. You can copy the text or send it with another app. Sending all best times of a day at once needs Hourwagon Pro.</li>
+  <li>Hourwagon doesn't read or change your calendar and sends no invitations.</li>
+</ul>
+
+<h2>Whose Turn?</h2>
+<ul>
+  <li><strong>What it counts.</strong> How much earlier than their working hours someone starts for a meeting, or how much later they stay. On a day off, the whole meeting counts.</li>
+  <li><strong>What it suggests.</strong> Times after which the highest total is as low as possible. A time is left out when it asks more than an hour more of someone than the gentlest time of that day, and when it falls on somebody's day off.</li>
+  <li><strong>Which meetings count.</strong> The day after a time you sent, the app asks if you met. You can also add and delete meetings yourself. Start Over sets the totals back to zero.</li>
+</ul>
+
+<h2>Clock Changes</h2>
+<ul>
+  <li>The page shows how daylight-saving time moves your meeting on everyone's clock, if you meet every week. The next change is free, the following 12 months and the notifications need Hourwagon Pro.</li>
+  <li><strong>No notification came.</strong> They are for planners whose meeting you have moved to a fixed time. Also check Hourwagon under Notifications in the iOS Settings app. Open Hourwagon now and then, because an iOS update can bring new rules.</li>
 </ul>
 
 <h2>Your data</h2>
 <ul>
-  <li><strong>Moving to a new device.</strong> HourGrid doesn't sync. Your planners move with a device backup or a direct transfer from your old iPhone or iPad.</li>
+  <li><strong>Moving to a new device.</strong> Hourwagon doesn't sync. Your planners move with a device backup or a direct transfer from your old iPhone or iPad.</li>
   <li><strong>Deleting the app deletes your planners.</strong> We have no copy and can't restore them.</li>
 </ul>
 
-<h2>HourGrid Pro</h2>
+<h2>Hourwagon Pro</h2>
 <ul>
-  <li>HourGrid Pro is a monthly or yearly subscription. It adds unlimited planners, up to 6 people in each, and copying and sharing the best times, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
-  <li><strong>New device or reinstalled?</strong> In HourGrid, open Settings › See Plans and tap Restore Purchases.</li>
+  <li>Hourwagon Pro is a monthly or yearly subscription. It adds the totals and suggestions in Whose Turn?, 12 months of clock changes with notifications, unlimited planners with up to 6 people in each, and all best times in one message, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
+  <li><strong>New device or reinstalled?</strong> In Hourwagon, open Settings › See Plans and tap Restore Purchases.</li>
   <li>Cancel or change your plan in the iOS Settings app under your Apple Account › Subscriptions. To avoid being charged after a free trial, cancel at least 24 hours before it ends. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<h2 id="report-an-ad">Report an ad</h2>
+<p>The free version of Hourwagon shows ads from Google. If an ad is inappropriate, offensive or not suitable for children:</p>
+<ul>
+  <li>Tap the small ⓘ or ✕ in the corner of the ad and choose to report it. This tells Google which ad it was.</li>
+  <li>If you can't, email us with a screenshot of the ad, the date and your country, and we will block it. The address is at the top of this page.</li>
 </ul>
 
 <h2>About the times</h2>
 <p>Times use the time-zone database built into iOS on this device. Rules and daylight-saving dates can change. Check important meetings before you send invitations.</p>
 
 <h2>Privacy and terms</h2>
-<p>See the <a href="./">HourGrid privacy policy</a> and the <a href="https://e8013585.github.io/hourgrid-ios-terms/">terms of use</a>.</p>
+<p>See the <a href="./">Hourwagon privacy policy</a> and the <a href="https://e8013585.github.io/hourwagon-ios-terms/">terms of use</a>.</p>
 </main>
 </body>
 </html>
